@@ -16,9 +16,16 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-projects",
+          title: "Projects",
+          description: "Selected research and software projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
         },{id: "nav-cv",
           title: "CV",
-          description: "This is a shortened version of my resume.",
+          description: "My academic CV.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -45,7 +52,31 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{
+      },{id: "news-started-my-ms-by-research-at-iiit-hyderabad-with-prof-charu-sharma",
+          title: 'Started my MS by Research at IIIT Hyderabad with Prof. Charu Sharma.',
+          description: "",
+          section: "News",},{id: "news-teaching-assistant-at-the-3d-vision-summer-school",
+          title: 'Teaching Assistant at the 3D Vision Summer School.',
+          description: "",
+          section: "News",},{id: "news-serving-as-a-teaching-assistant-for-the-nhai-training-program",
+          title: 'Serving as a Teaching Assistant for the NHAI Training Program.',
+          description: "",
+          section: "News",},{id: "projects-3d-point-cloud-anomaly-detection",
+          title: '3D Point Cloud Anomaly Detection',
+          description: "Diffusion-based unsupervised anomaly localization on point clouds.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/anomaly-detection-3d/";
+            },},{id: "projects-nerf-training-optimization",
+          title: 'NeRF Training Optimization',
+          description: "Sample prioritization to speed up NeRF convergence.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/nerf-training/";
+            },},{id: "projects-smart-attendance-system",
+          title: 'Smart Attendance System',
+          description: "Face-recognition based attendance with React, Flask and OpenCV.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/smart-attendance/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
