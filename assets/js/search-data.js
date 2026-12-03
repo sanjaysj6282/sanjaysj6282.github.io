@@ -23,6 +23,27 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
+        },{id: "nav-experience",
+          title: "Experience",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/experience/";
+          },
+        },{id: "nav-teaching-amp-service",
+          title: "Teaching &amp; Service",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching-service/";
+          },
+        },{id: "nav-awards",
+          title: "Awards",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/awards/";
+          },
         },{id: "nav-cv",
           title: "CV",
           description: "My academic CV.",
