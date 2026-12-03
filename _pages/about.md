@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 # subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-subtitle: <b>MS by Research @ IIIT Hyderabad</b> <br> 3D Vision · Point Clouds · Generative Model
+subtitle: <b>MS by Research @ IIIT Hyderabad</b> <br> 3D Vision · Point Clouds · Generative Models · Adversarial Robustness
 
 profile:
   align: right
@@ -17,10 +17,10 @@ profile:
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
-# announcements:
-#   enabled: true # includes a list of news items
-#   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-#   limit: 5 # leave blank to include all the news in the `_news` folder
+announcements:
+  enabled: true # includes a list of news items
+  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  limit: 5 # leave blank to include all the news in the `_news` folder
 
 # latest_posts:
 #   enabled: true
@@ -28,16 +28,14 @@ social: true # includes social icons at the bottom of the page
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am currently an MS by Research at [IIIT Hyderabad](https://www.iiit.ac.in/), working under the guidance of Prof. [Charu Sharma](https://charusharma.org/) at the [Machine Learning Lab (MLL)](https://mll.iiit.ac.in/). My research lies at the intersection of 3D computer vision and deep generative modeling, with a focus on point cloud representation learning, diffusion models for anomaly detection, and geometry-aware neural architectures.
+I am an MS by Research student in Computer Science at [IIIT Hyderabad](https://www.iiit.ac.in/), advised by Prof. [Charu Sharma](https://charusharma.org/) at the [Machine Learning Lab (MLL)](https://mll.iiit.ac.in/). I am a recipient of the national **IndiaAI Fellowship** (MeitY) for research in 3D computer vision.
 
-Prior to this, I interned at MLL with Prof. Charu Sharma, where I explored knowledge distillation for 3D models — this work led to a publication at _WACV_ 2025. I also interned with Prof. [Ramanathan Muthuganapathy](https://ed.iitm.ac.in/~raman/) at the [Advanced Geometric Computing Lab (AGCL)](https://ed.iitm.ac.in/~raman/agcl/agcl.html), IIT Madras, working on deep learning for 2D CAD sketch reconstruction, which resulted in a publication at _Computers & Graphics_.
+My research lies at the intersection of 3D computer vision and deep generative modeling. Currently I work on:
 
-My technical strengths include building lightweight and efficient deep learning pipelines for 3D tasks. I’m also passionate about optimizing neural rendering techniques like NeRF for speed and memory efficiency.
+- **Adversarial robustness of 3D perception**: TRAP, a targeted region-based attack on LiDAR-based 3D detectors (PointPillars, PointRCNN, PV-RCNN) on KITTI and nuScenes, reaching over 90% attack success rate.
+- **Sparse-view 3D scene reconstruction** with diffusion models and Gaussian fields.
+- **3D human-animal interaction** from a single image (PAWS), and diffusion-based anomaly detection on point clouds.
 
-Outside of research, I enjoy solving real-world problems through full-stack product development, participating in hackathons, and mentoring junior students through community activities.
+Previously, I was a research intern at MLL, where I developed **PointKAD**, an adversarial knowledge distillation framework for point clouds (40x compression, published at _WACV_ 2025). Before that, I interned with Prof. [Ramanathan Muthuganapathy](https://ed.iitm.ac.in/~raman/) at the [Advanced Geometric Computing Lab (AGCL)](https://ed.iitm.ac.in/~raman/agcl/agcl.html), IIT Madras, on deep learning for 2D CAD sketches, resulting in **SketchCADGAN** in _Computers & Graphics_. I completed my B.Tech in Computer Science at TKM College of Engineering.
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+I have been a Teaching Assistant for the NHAI Training Program and the 3D Vision Summer School. Outside research, I enjoy full-stack development and organizing technical events.

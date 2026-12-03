@@ -1,97 +1,98 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
-
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: MS by Research in CSE
+      institution: IIIT Hyderabad
+      year: 2024 - Mar 2027
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - "CGPA: 8.17/10.0"
+        - "Advisor: Prof. Charu Sharma, Machine Learning Lab"
+    - title: B.Tech in Computer Science and Engineering
+      institution: TKM College of Engineering
+      year: 2020 - 2024
       description:
-        - Description 1.
-        - Description 2.
+        - "CGPA: 8.70/10.0"
+    - title: Class 12th CBSE
+      institution: Arya Central School
+      year: 2020
+      description:
+        - "96.4%"
+    - title: Class 10th CBSE
+      institution: Arya Central School
+      year: 2018
+      description:
+        - "91.4%"
 
 - title: Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Graduate Researcher
+      institution: Machine Learning Lab (MLL), IIIT Hyderabad
+      year: July 2024 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - Designed TRAP, a targeted region-based adversarial attack framework against LiDAR-based 3D detectors (PointPillars, PointRCNN, PV-RCNN) on KITTI/nuScenes, achieving over 90% attack success rate.
+        - Built a sparse-view 3D scene reconstruction pipeline combining diffusion models and Gaussian fields for novel view synthesis.
+    - title: Research Intern
+      institution: Machine Learning Lab (MLL), IIIT Hyderabad
+      year: July 2023 - Mar 2024
       description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
+        - Conducted analysis and evaluation of various knowledge distillation techniques in computer vision.
+        - Authored PointKAD, an adversarial knowledge distillation framework for point clouds, achieving 40x model compression while improving student accuracy by up to 2.4% over vanilla KD on ScanObjectNN and reversing a 14.6% accuracy drop in cross-family teacher-student settings (WACV 2025).
+    - title: Research Intern
+      institution: Advanced Geometric Computing Lab (AGCL), IIT Madras
+      year: Dec 2022 - Feb 2024
       description:
+        - Enhanced a 2D CAD sketch dataset for precision and clarity.
+        - Developed classification and reconstruction methods for 2D CAD models.
+        - Analyzed CAD models to categorize design elements and operations, generating corresponding CAD command sequences.
+        - Published SketchCADGAN in Computers & Graphics, a deep-learning technique to inpaint incomplete user-drawn CAD sketches.
 
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
+- title: Publications
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - "<b>Sanjay S J</b> and Charu Sharma (2026). TRAP: Targeted Region-Based Attack on Point Cloud Detection. <i>Under Review</i>."
+    - "Akash J, <b>Sanjay S J</b>, and Charu Sharma (2026). SparseSight: Sparse-view Scene Inference via Generative priors for High-fidelity 3D Reconstruction. <i>Under Review</i>."
+    - "Samarth Srihari Rao*, Akash J*, Sreehari Rajan, <b>Sanjay S J</b>, and Charu Sharma (2026). PAWS: Contact-Aware 3D Human-Animal Interaction from a Single Image. <i>Under Review</i>."
+    - "<b>Sanjay S J</b>*, Akash J*, Sreehari Rajan*, Dimple Shajahan, and Charu Sharma (2025). Adversarial Learning based Knowledge Distillation on 3D Point Clouds. <i>WACV</i>."
+    - "Kendre, P. P., Kosalaraman, K. K., <b>Sanjay S J</b>, Rajan, S., Jayan, A., and Muthuganapathy, R. (2023). SketchCADGAN: A generative approach for completing partially drawn query sketches of engineering shapes to enhance retrieval system performance. <i>Computers & Graphics</i> 115, 55-68."
+
+- title: Teaching & Service
+  type: time_table
+  contents:
+    - title: Teaching Assistant
+      institution: NHAI Training Program
+      year: May 2026
+    - title: Teaching Assistant
+      institution: 3D Vision Summer School
+      year: June 2025
+    - title: Chairman
+      institution: IEI - TKMCE
+      year: May 2022 - June 2024
+      description:
+        - Led a team of 21 members.
+        - Organized coding competitions and technical events (workshops, meetups, webinars) for over 100 students.
+    - title: Student Coordinator
+      institution: Hestia - TKMCE
+      year: Apr 2022 - May 2022
+      description:
+        - Coordinated Capture the Flag and the CS department expo at the Techno-cultural Fest for 200+ students.
+
+- title: Achievements
+  type: list
+  contents:
+    - Recipient of the national <b>IndiaAI Fellowship</b> (MeitY) for research in 3D Computer Vision.
+    - Scholarship recipient for KubeCon + CloudNativeCon Open Source Summit.
+
+- title: Technical Skills
+  type: map
+  contents:
+    - name: Languages
+      value: Python, Java, C, C++, JavaScript
+    - name: Libraries/Frameworks
+      value: PyTorch, Open3D, OpenCV, TensorFlow, scikit-learn, ReactJS, Django, Flask
+
+- title: Relevant Coursework
+  type: list
+  contents:
+    - Linear Algebra and Calculus, Data Structures, Graph Theory, Operating Systems, Computer Networks, Algorithm Analysis and Design, Security in Computing, Distributed Computing
+    - Computational Fundamentals for Machine Learning, Neural Networks and Deep Learning, Reinforcement Learning, Statistical Methods in AI, Topics in Applied Optimization, Digital Image Processing, Computer Vision
