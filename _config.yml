@@ -50,7 +50,7 @@ repo_trophies:
 #   default, clean-minimal, editorial-serif, soft-cards, developer-dark,
 #   tufte, academic-blue, pastel-gradient, neo-brutalist, swiss
 # (styles are defined in _sass/_styles.scss)
-site_style: default
+site_style: developer-dark
 
 navbar_fixed: true
 footer_fixed: true
