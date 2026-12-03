@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang }}">
+<html lang="{{ site.lang }}"{% if site.site_style and site.site_style != "default" %} data-style="{{ site.site_style }}"{% endif %}>
   <!-- Head -->
   <head>
     {% if page.redirect %}
