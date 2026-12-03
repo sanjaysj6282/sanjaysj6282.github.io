@@ -47,6 +47,13 @@
         - Analyzed CAD models to categorize design elements and operations, generating corresponding CAD command sequences.
         - Published SketchCADGAN in Computers & Graphics, a deep-learning technique to inpaint incomplete user-drawn CAD sketches.
 
+    - title: Product Development Intern
+      institution: RadicalX (Remote)
+      year: Oct 2022 - Dec 2022
+      description:
+        - Led the agile development of the website backend using Node.js and Firebase.
+        - Enabled companies to hire people on a contractual basis and manage hiring programs via a secure dashboard.
+
 - title: Publications
   type: list
   contents:
