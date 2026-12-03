@@ -3,7 +3,7 @@ layout: cv
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 5
+nav_order: 7
 cv_pdf: https://drive.google.com/file/d/1-RVQHIKHgCutfkT72WDGuNL18xo-9xts/view?usp=sharing
 # you can also use external links here
 description: My academic CV.

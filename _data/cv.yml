@@ -77,11 +77,14 @@
       description:
         - Coordinated Capture the Flag and the CS department expo at the Techno-cultural Fest for 200+ students.
 
-- title: Achievements
-  type: list
+- title: Awards
+  type: time_table
   contents:
-    - Recipient of the national <b>IndiaAI Fellowship</b> (MeitY) for research in 3D Computer Vision.
-    - Scholarship recipient for KubeCon + CloudNativeCon Open Source Summit.
+    - title: IndiaAI Fellowship
+      institution: Ministry of Electronics and Information Technology (MeitY), Government of India
+      year: 2025
+      description:
+        - National fellowship awarded for research in 3D Computer Vision.
 
 - title: Technical Skills
   type: map
